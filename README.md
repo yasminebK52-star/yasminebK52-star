@@ -1,5 +1,9 @@
-## Hi there 👋
-
+name:        yasmine
+location:    Algeria 🇩🇿
+role:        statistic and data science student
+currently:   learning and trying lot of things related to DATA
+ask_me_about: Web development, UI design, open source
+fun_fact:    i just vibe code 
 <!--
 **yasminebK52-star/yasminebK52-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
