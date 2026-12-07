@@ -1,138 +1,80 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Hello%2C%20I'm%20YOUR_NAME&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Lifelong%20Learner&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:54075d,100:be58db&height=180&section=header&text=Hi%2C%20I'm%20Yasmine&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Student&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=B79CED&center=true&vCenter=true&width=520&lines=Welcome+to+my+little+corner+of+GitHub+%E2%9C%A8;I+turn+coffee+into+code+%E2%98%95;Currently+building+something+cool+%F0%9F%9A%80;Let's+create+something+beautiful+together" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=yasminebK52-star:&label=Profile%20Views&color=b79ced&style=flat-square)
-![Followers](https://img.shields.io/github/followers/yasminebK52-star?label=Followers&style=flat-square&color=f4a6c0&labelColor=2b2d42)
-![Stars](https://img.shields.io/github/stars/yasminebK52-star?label=Stars&style=flat-square&color=ffd6a5&labelColor=2b2d42)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=BE58DB&center=true&vCenter=true&width=500&lines=Curious+about+data+and+how+it+tells+stories;Learning+something+new+every+day;Building+projects+to+grow+my+skills" alt="typing"/>
 
 </div>
 
 <br/>
 
-## 🌸 About Me
+## About me
 
-```yaml
-name:        yasminebK52-star
-location:    Algeria 🇩🇿
-role:         final year student in statistic and data science
-currently:    learning and building projects 
-```
+I'm a data science student who loves turning raw data into something meaningful. I'm still early in my journey, and I'm using GitHub to learn in public, build real projects, and get better with every one.
+
+- 📚 Studying **Data Science**
+- 🌱 Currently learning **Machine Learning** and **data visualization**
+- 🎯 Goal: build as many projects as I can and grow into a data scientist
+- 🤝 Open to collaborating and learning from others
 
 <br/>
 
-## 🛠️ Tech Stack
+## Tools I use
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,java,cpp&theme=dark" alt="languages"/>
-
-**Frameworks & Tools**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,django,flask&theme=dark" alt="frameworks"/>
-
-**Databases & DevOps**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,linux&theme=dark" alt="devops"/>
-
-**Design & Workflow**
-
-<img src="https://skillicons.dev/icons?i=figma,vscode,github,notion&theme=dark" alt="design"/>
+![Python](https://img.shields.io/badge/Python-54075d?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-7a2a8a?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-9b3fb3?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-be58db?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-54075d?style=for-the-badge&logo=mysql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-7a2a8a?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-9b3fb3?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
+## What I've worked on
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yasminebK52-star&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=b79ced&icon_color=f4a6c0&text_color=c9d1d9&border_radius=14" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasminebK52-star&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=b79ced&text_color=c9d1d9&border_radius=14" alt="top languages"/>
+| Project | What it is | Tools |
+|---|---|---|
+| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | Python, Pandas |
+| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | SQL, Matplotlib |
+| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | Scikit-learn |
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=yasminebK52-star&theme=radical&hide_border=true&background=0d1117&ring=b79ced&fire=f4a6c0&currStreakLabel=b79ced&border_radius=14" alt="streak"/>
+## What's next
+
+- [ ] Build more end-to-end data projects
+- [ ] Go deeper into machine learning
+- [ ] Practice with real-world datasets (Kaggle)
+- [ ] Learn data storytelling and dashboards
+- [ ] Contribute to open source
+
+<br/>
+
+## My GitHub
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=yasminebK52-star&show_icons=true&hide_border=true&bg_color=0d1117&title_color=be58db&icon_color=be58db&text_color=c9d1d9&border_radius=12" alt="stats"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasminebK52-star&layout=compact&hide_border=true&bg_color=0d1117&title_color=be58db&text_color=c9d1d9&border_radius=12" alt="top languages"/>
 
 </div>
 
 <br/>
 
-## ✨ Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌿 Project One</h3>
-      <p>A short, punchy description of what this project does and why it matters.</p>
-      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
-      <a href="https://github.com/yasminebK52-star/project-one">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌙 Project Two</h3>
-      <p>Another project you're proud of. Keep it to one or two lines.</p>
-      <p><code>Python</code> <code>Flask</code> <code>SQLite</code></p>
-      <a href="https://github.com/yasminebK52-star/project-two">View Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Project Three</h3>
-      <p>Something creative, experimental, or just fun to build.</p>
-      <p><code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code></p>
-      <a href="https://github.com/yasminebK52-star/project-three">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔮 Project Four</h3>
-      <p>Your open-source contribution or a collaboration.</p>
-      <p><code>Java</code> <code>Spring</code> <code>PostgreSQL</code></p>
-      <a href="https://github.com/yasminebK52-star/project-four">View Repository →</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-
-<br/>
-
-## 🐍 Contribution Snake
+## Let's connect
 
 <div align="center">
 
-<!-- Needs a one-time GitHub Action: see the note at the bottom of this file -->
-<img src="https://raw.githubusercontent.com/yasminebK52-star/yasminebK52-star/output/github-snake-dark.svg" alt="snake animation" width="100%"/>
-
-</div>
-
-<br/>
-
-## 💌 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-b79ced?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://twitter.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/Twitter-f4a6c0?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
-<a href="https://instagram.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/Instagram-ffb5a7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-8ecae6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-cdb4db?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-be58db?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-54075d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20beautiful.&author=Kent%20Beck" alt="quote"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:54075d,100:be58db&height=100&section=footer" width="100%" alt="footer"/>
 
 </div>
-
-<!--
