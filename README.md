@@ -13,7 +13,7 @@
 I'm a data science student who loves turning raw data into something meaningful. I'm still early in my journey, and I'm using GitHub to learn in public, build real projects, and get better with every one.
 
 - 📚 Studying **Data Science**
-- 🌱 Currently learning **Machine Learning** and **data visualization**
+- 🌱 Currently learning **DEEP LEARNING** and **LLMs**
 - 🎯 Goal: build as many projects as I can and grow into a data scientist
 - 🤝 Open to collaborating and learning from others
 
@@ -31,17 +31,16 @@ I'm a data science student who loves turning raw data into something meaningful.
 ![Jupyter](https://img.shields.io/badge/Jupyter-7a2a8a?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-9b3fb3?style=for-the-badge&logo=git&logoColor=white)
 
-</div>
-
-<br/>
+</div><br/>
 
 ## What I've worked on
+<div align="center">
 
-| Project | What it is | Tools |
-|---|---|---|
-| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | Python, Pandas |
-| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | SQL, Matplotlib |
-| **[Project name](https://github.com/yasminebK52-star/REPO_NAME)** | One sentence about what you did and what you found | Scikit-learn |
+Curious about what I've been building? 👀 Head over to my repositories and check out the projects I've worked on.
+
+<a href="https://github.com/yasminebK52-star?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-be58db?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"/></a>
+
+</div> <br/>
 
 <br/>
 
